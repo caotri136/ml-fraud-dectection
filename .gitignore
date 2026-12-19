@@ -24,11 +24,5 @@ Thumbs.db
 .vscode/
 .idea/
 
-# ===== Model / output lớn =====
-*.pkl
-*.joblib
-*.h5
-!reports/figures/.gitkeep
-
 # ===== Credentials =====
 kaggle.json
